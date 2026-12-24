@@ -1,0 +1,40 @@
+body{
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: darkmagenta;
+}
+
+.game-rac{
+    position: relative;
+    width: 1000px;
+    height: 200px;
+    border: 1px solid #def78f;
+    background-image: url("../images/depositphotos_123192994-stock-illustration-flat-style-game-background.jpg");
+    animation: passThrough 20s linear infinite;
+}
+
+@keyframes passThrough {
+    0%{
+        background-position: 1000px 0;
+    }
+    100%{
+        background-position: -1000px 0;
+    }
+}
+
+.hero {
+    position: absolute;
+    top: 106px;
+    left: 60px;
+    width: 35px;
+    height: 60px;
+    background-color:slateblue;
+}
+
+.obstical{
+    position: absolute;
+    background-color: crimson;
+    bottom: 34px;
+}
