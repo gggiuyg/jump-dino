@@ -2,7 +2,7 @@ let minY = 0;
 const hero = document.querySelector(".hero");
 let y = hero.offsetTop;
 let maxY = hero.offsetTop;
-let offset=6;
+let offset=5;
 let isSpacePressed=false;
 let isGameOver=false;
 let score=0;
@@ -37,7 +37,7 @@ function update(){
 update();
 
 const game = document.querySelector(".game-rac");
-const speed = 6;
+const speed = 4;
 
 const shapes = [
     [30, 30], 
@@ -76,7 +76,6 @@ function createObstacle() {
 
 }
 
-// новые препятствия не создаются, пока вкладка скрыта, чтобы они не слипались
 function spawn() {
     if (isGameOver) return;
     if (!document.hidden) createObstacle();
@@ -86,8 +85,7 @@ function spawn() {
 function isHit(el) {
     const a = hero.getBoundingClientRect();
     const b = el.getBoundingClientRect();
-    return a.left < b.right && a.right > b.left &&
-           a.top < b.bottom && a.bottom > b.top;
+    return a.left < b.right && a.right > b.left && a.bottom > b.top;
 }
 
 spawn();
