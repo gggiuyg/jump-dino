@@ -38,3 +38,18 @@ body{
     background-color: crimson;
     bottom: 34px;
 }
+
+.score{
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 4px 8px;
+    font: bold 16px sans-serif;
+    z-index: 1;
+}
+
+.game-over{
+    animation-play-state: paused;
+}
