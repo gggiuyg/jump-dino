@@ -90,7 +90,6 @@ function isHit(el) {
 
 spawn();
 
-// счет: сколько секунд продержались без столкновения
 setInterval(() => {
     if (isGameOver || document.hidden) return;
     score++;
